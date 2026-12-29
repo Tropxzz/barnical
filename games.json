@@ -11,7 +11,7 @@
     "Strategy & Sim",
     "Sports"
   ],
-  "count": 83,
+  "count": 94,
   "games": [
     {
       "filename": "clamongus.html",
@@ -306,6 +306,83 @@
       "section": "Pokémon",
       "url": "https://tropxzz.github.io/barnical/clpokemoncrystal.html",
       "thumbnail": "thumbnails/clpokemoncrystal.jpg"
+    },
+    {
+      "filename": "clpokemonemerald.html",
+      "title": "Pokémon Emerald",
+      "section": "Pokémon",
+      "url": "https://tropxzz.github.io/barnical/clpokemonemerald.html",
+      "thumbnail": "thumbnails/clpokemonemerald.jpg"
+    },
+    {
+      "filename": "clpokemonfirered.html",
+      "title": "Pokémon FireRed",
+      "section": "Pokémon",
+      "url": "https://tropxzz.github.io/barnical/clpokemonfirered.html",
+      "thumbnail": "thumbnails/clpokemonfirered.jpg"
+    },
+    {
+      "filename": "clpokemonleafgreen.html",
+      "title": "Pokémon LeafGreen",
+      "section": "Pokémon",
+      "url": "https://tropxzz.github.io/barnical/clpokemonleafgreen.html",
+      "thumbnail": "thumbnails/clpokemonleafgreen.jpg"
+    },
+    {
+      "filename": "clpokeruby.html",
+      "title": "Pokémon Ruby",
+      "section": "Pokémon",
+      "url": "https://tropxzz.github.io/barnical/clpokeruby.html",
+      "thumbnail": "thumbnails/clpokeruby.jpg"
+    },
+    {
+      "filename": "clpokemonsapphire.html",
+      "title": "Pokémon Sapphire",
+      "section": "Pokémon",
+      "url": "https://tropxzz.github.io/barnical/clpokemonsapphire.html",
+      "thumbnail": "thumbnails/clpokemonsapphire.jpg"
+    },
+    {
+      "filename": "clpokemongold.html",
+      "title": "Pokémon Gold",
+      "section": "Pokémon",
+      "url": "https://tropxzz.github.io/barnical/clpokemongold.html",
+      "thumbnail": "thumbnails/clpokemongold.jpg"
+    },
+    {
+      "filename": "clpokemonsilver.html",
+      "title": "Pokémon Silver",
+      "section": "Pokémon",
+      "url": "https://tropxzz.github.io/barnical/clpokemonsilver.html",
+      "thumbnail": "thumbnails/clpokemonsilver.jpg"
+    },
+    {
+      "filename": "clpokered.html",
+      "title": "Pokémon Red",
+      "section": "Pokémon",
+      "url": "https://tropxzz.github.io/barnical/clpokered.html",
+      "thumbnail": "thumbnails/clpokered.jpg"
+    },
+    {
+      "filename": "clpokeyellow.html",
+      "title": "Pokémon Yellow",
+      "section": "Pokémon",
+      "url": "https://tropxzz.github.io/barnical/clpokeyellow.html",
+      "thumbnail": "thumbnails/clpokeyellow.jpg"
+    },
+    {
+      "filename": "clpokemonmysterydungeon.html",
+      "title": "Pokémon Mystery Dungeon",
+      "section": "Pokémon",
+      "url": "https://tropxzz.github.io/barnical/clpokemonmysterydungeon.html",
+      "thumbnail": "thumbnails/clpokemonmysterydungeon.jpg"
+    },
+    {
+      "filename": "clsunandmoon.html",
+      "title": "Sun and Moon",
+      "section": "Pokémon",
+      "url": "https://tropxzz.github.io/barnical/clsunandmoon.html",
+      "thumbnail": "thumbnails/clsunandmoon.jpg"
     },
     {
       "filename": "clpokemonstadium.html",
